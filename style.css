@@ -1,0 +1,39 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+p{
+    font-size: 30px;
+}
+
+input{
+    height: 60px;
+    width: 110px;
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+button{
+    height: 40px;
+    width: 200px;
+    background-color: black;
+    color: white;
+    margin-top: 20px;
+    border-radius: 5px;
+}
+
+.img-container img{
+    height: 250px;
+    width: 400px;
+    margin: 5px;
+    border-radius: 5px;
+
+}
+
+.img-container{
+    text-align: center;
+    margin-top: 20px;
+
+}
